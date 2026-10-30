@@ -46,3 +46,15 @@ h4 {
 main {
     color:black;
 }
+
+@media (max-width: 700px){
+    .playl {
+        width: 80%;
+        padding: 5px;
+    }
+    .Ariya-playlist,
+    .Tenora-playlist,
+    .Dominore-playlist {
+        font-size: 12px;
+    }
+}

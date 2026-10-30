@@ -1,3 +1,6 @@
+h1 {
+    margin: 0;
+}
 body {
     font-family: 'Times New Roman', Times, serif;
     background-color: rgb(14, 14, 14);
@@ -40,4 +43,14 @@ footer {
 }
 button {
     font-family: 'Times New Roman', Times, serif;
+}
+
+
+@media (max-width: 700px){
+    footer {
+        font-size: 11px;
+    }
+    header {
+        font-size: 11px;
+    }
 }

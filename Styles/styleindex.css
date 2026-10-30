@@ -1,11 +1,15 @@
+* {
+    box-sizing: border-box;
+}
 main {
     color: white;
     display: flex;
     flex-direction: column;
-    width: fit-content;
-    max-width: 100%;
+    width: 100%;
+    max-width: 900px;
     margin: 0 auto;
     padding: 20px;
+    box-sizing: border-box;
 }
 nav.navig {
     font-size: 24px;
@@ -35,6 +39,8 @@ tr {
 #photo {
     display: flex;
     justify-content: flex-start;
+    max-width: 100%;
+    height: auto;
 }
 .card {
     background-color: rgb(34, 34, 34);
@@ -44,4 +50,32 @@ tr {
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(78, 78, 78, 0.05);
     box-sizing: border-box;
+}
+
+@media (max-width: 700px){
+    body {
+        width: 100%;
+    }
+    header {
+        align-items: center;
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+    }
+    nav.navig {
+        gap: 10px;
+        display: flex;
+        align-items: center;
+        margin: 0;
+    }
+    #photo img{
+        max-width: 100%;
+    }
+    table {
+        font-size: 11px;
+        width: 100%;
+    }
+    a {
+        font-size: 14px;
+    }
 }

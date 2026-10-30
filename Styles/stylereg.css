@@ -2,6 +2,7 @@ main {
     display: flex;
     justify-content: center;
     padding: 20px;
+    flex: 1;
 }
 .tab {
     display: flex;
@@ -74,4 +75,24 @@ small {
     margin-left: 4px;
     color: darkcyan;
     font-weight: normal;
+}
+
+@media (max-width: 700px) {
+    main {
+        padding: 10px;
+    }
+    .tab {
+        flex-wrap: wrap;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+        gap: 20px;
+    }
+    .registr,
+    .log {
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 10px;
+    }
 }
