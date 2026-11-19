@@ -1,10 +1,7 @@
-h4 {
-    color: white;
-}
 h1 {
     text-align: center;
 }
-#interests {
+#interests, #goals {
     box-shadow: 0 0 16px rgb(158, 158, 158);
     display: flex;
     align-items: center;
@@ -13,61 +10,13 @@ h1 {
     width: 100%;
     max-width: 800px;
     height: auto;
-    min-height: 450px;
-    background-color: rgb(34,34,34);
+    background-color: rgb(181, 227, 253);
     border-radius: 30px;
     font-size: 30px;
-    color: #fff;
+    padding: 30px 20px;
+    box-sizing: border-box;
 }
-.interests-container {
-    display: flex;
-    gap: 10px;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    width: 100%;
-}
-.interest-card {
-    width: 100%;
-    max-width: 180px;
-    min-height: 200px;
-    display: flex;
-    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.8);
-    background: linear-gradient(188deg, rgb(120, 255, 214),rgb(0, 121, 145));
-    color: #fff;
-    font-size: 22px;
-    font-weight: 600;
-    border-radius: 16px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
-    padding: 20px;
-    transition: transform .3s, box-shadow .3s;
-    cursor: pointer;
-    margin: 10px;
-}
-
-.interest-card:hover {
-    transform: translateY(5px);
-    box-shadow: 0 12px 12px rgba(0, 130, 156, 0.377);
-}
-#goals {
-    font-size: 30px;
-    color: #fff;
-    box-shadow: 0 0 16px rgb(158, 158, 158);
-    display: flex;
-    align-items: center;
-    margin: 50px auto;
-    padding: 10px;
-    flex-direction: column;
-    width: 100%;
-    max-width: 800px;
-    height: auto;
-    min-height: 400px;
-    background-color: rgb(34,34,34);
-    border-radius: 30px;
-    font-size: 30px;
-    padding-bottom: 30px;
-}
-.goals-container {
+.interests-container, .goals-container {
     display: flex;
     gap: 20px;
     justify-content: center;
@@ -75,17 +24,14 @@ h1 {
     flex-wrap: wrap;
     width: 100%;
 }
-.goals-card {
-    width: 100%;
-    max-width: 180px;
-    min-height: 200px;
-    height: auto;
-    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.8);
-    display: flex;
+.interest-card, .goals-card {
     justify-content: center;
     align-items: center;
+    width: 100%;
+    max-width: 220px;
+    min-height: 150px;
+    display: flex;
     background: linear-gradient(188deg, rgb(120, 255, 214),rgb(0, 121, 145));
-    color: #fff;
     font-size: 22px;
     font-weight: 600;
     border-radius: 16px;
@@ -93,9 +39,14 @@ h1 {
     padding: 20px;
     transition: transform .3s, box-shadow .3s;
     cursor: pointer;
-    margin: 10px;
+    margin: 0;
+    box-sizing: border-box;
 }
 
+.interest-card:hover {
+    transform: translateY(5px);
+    box-shadow: 0 12px 12px rgba(0, 130, 156, 0.377);
+}
 .goals-card:hover {
     transform: translateY(5px);
     box-shadow: 0 12px 12px rgba(0, 130, 156, 0.377);
@@ -106,30 +57,35 @@ h1 {
     align-items: center;
     justify-content: center;
 }
-
-@media(max-width: 700px) {
+.textcard {
+    font-size: 36px;
+    margin: 12px;
+}
+@media (min-width: 320px) and (max-width: 1024px) {
     .video-section video {
         width: 100%;
     }
-    h4 {
+    .textcard {
         text-align: center;
-        font-size: 18px;
+        font-size: 32px;
     }
-    .interest-card, .goals-card {
+    #interests, #goals {
+        width: 95%;
+        padding: 20px 15px;
+        margin: 20px auto;
+    }
+    .interests-container,
+    .goals-container {
+        flex-direction: column;
+        padding: 0;
+        gap: 12px;
+    }
+    .interest-card,
+    .goals-card {
         width: 100%;
-        font-size: 14px;
-        min-height: 0;
-        padding: 15px;
-    }
-    #interests{
-        padding-bottom: 20px;
-        width: 90%;
-    }
-    .interests-container, .goals-container {
-        padding: 0 20px;
-    }
-    #goals {
-        width: 85%;
-        min-height: 0;
+        max-width: 100%;
+        font-size: 24px;
+        min-height: 100px;
+        padding: 16px;
     }
 }

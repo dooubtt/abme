@@ -3,7 +3,6 @@ h1 {
 }
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: rgb(14, 14, 14);
     margin: 0;
     padding: 0;
     min-height: 100vh;
@@ -16,11 +15,24 @@ a {
     outline: none;
     transition: .3s;
 }
+nav.navig {
+    font-size: 28px;
+    display: flex;
+    gap: 20px;
+    margin-right: 20px;
+    align-items: center;
+    flex-direction: row;
+    margin-left: auto;
+}
 header {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 22px;
     justify-content: center;
+    align-items: center;
     color: black;
-    background: linear-gradient(188deg, rgb(254, 255, 255) 10%, rgb(120, 255, 214) 52%, rgb(0, 121, 145) 92%);
-    box-shadow: 0 8px 16px rgba(50, 103, 128, 0.87);
+    background: linear-gradient(188deg, rgb(254, 255, 255) 10%, rgb(120, 255, 214) 52%, rgb(244, 247, 248) 92%);
+    box-shadow: 0 8px 16px rgba(47, 255, 255, 0.87);
     display: flex;
     flex-direction: row;
     gap: 10px;
@@ -28,29 +40,50 @@ header {
     position: relative;
 }
 footer {
-    background: linear-gradient(188deg, rgb(254, 255, 255) 10%, rgb(120, 255, 214) 52%, rgb(0, 121, 145) 92%);
-    box-shadow: 0 8px 16px rgba(50, 103, 128, 0.87);
+    font-size: 22px;
+    background: linear-gradient(188deg, rgb(254, 255, 255) 10%, rgb(120, 255, 214) 52%, rgb(244, 247, 248) 92%);
+    box-shadow: 0px -8px 16px rgba(47, 255, 255, 0.87);
     display: flex;
     flex-direction: row;
-    gap: 10px;
+    justify-content: space-between;
     align-items: center;
     padding: 12px;
     position: relative;
     margin-top: auto;
-}
-#mail-foot {
-    margin-left: auto;
+    width: 100%;
+    box-sizing: border-box;
 }
 button {
     font-family: 'Times New Roman', Times, serif;
 }
 
 
-@media (max-width: 700px){
+@media (min-width: 320px) and (max-width: 1024px){
+    nav.navig {
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0;
+        width: 100%;
+    }
     footer {
-        font-size: 11px;
+        font-size: 20px;
+        flex-direction: column;
     }
     header {
-        font-size: 11px;
+        font-size: 20px;
+        text-align: center;
+        align-items: center;
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 4px 4px;
+    }
+    header h1 {
+        font-size: 36px;
     }
 }
