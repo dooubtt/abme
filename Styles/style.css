@@ -60,7 +60,17 @@ header a:hover {
     color: rgb(91, 91, 156);
     transition: .3s;
 }
-
+a:focus-visible {
+    outline: 2px solid rgb(1, 94, 131);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+.card a:focus-visible,
+.card:focus-within {
+    outline: 2px solid rgb(1, 94, 131);
+    outline-offset: 3px;
+    border-radius: 4px;
+} 
 @media (min-width: 320px) and (max-width: 1024px){
     nav.navig {
         gap: 10px;
