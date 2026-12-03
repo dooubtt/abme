@@ -56,7 +56,10 @@ footer {
 button {
     font-family: 'Times New Roman', Times, serif;
 }
-
+header a:hover {
+    color: rgb(91, 91, 156);
+    transition: .3s;
+}
 
 @media (min-width: 320px) and (max-width: 1024px){
     nav.navig {
@@ -84,6 +87,6 @@ button {
         padding: 4px 4px;
     }
     header h1 {
-        font-size: 36px;
+        font-size: 32px;
     }
 }

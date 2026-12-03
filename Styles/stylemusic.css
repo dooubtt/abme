@@ -34,6 +34,13 @@
     padding: 10px;
     width: 100%;
     box-sizing: border-box;
+    transition: .3s;
+}
+.Ariya-playlist:hover,
+.Tenora-playlist:hover,
+.Dominore-playlist:hover {
+    transform: scale(1.03);
+    transition: .3s;
 }
 .aud {
     width: 100%;

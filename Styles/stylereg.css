@@ -70,13 +70,18 @@ textarea {
     height: auto;
     padding: 20px;
     margin: 0;
+    transition: 0.3s
+}
+.registr:hover,
+.log:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
 }
 small {
     margin-left: 4px;
     color: darkcyan;
     font-weight: normal;
 }
-
 @media (min-width: 320px) and (max-width: 1024px) {
     main {
         padding: 10px;

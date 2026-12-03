@@ -13,7 +13,7 @@ h1 {
     background-color: rgb(181, 227, 253);
     border-radius: 30px;
     font-size: 30px;
-    padding: 30px 20px;
+    padding: 0 30px 40px;
     box-sizing: border-box;
 }
 .interests-container, .goals-container {
@@ -66,13 +66,14 @@ h1 {
         width: 100%;
     }
     .textcard {
+        margin-bottom: 10px;
         text-align: center;
         font-size: 32px;
     }
     #interests, #goals {
         width: 95%;
-        padding: 20px 15px;
-        margin: 20px auto;
+        padding: 0 20px 30px;
+        margin: 30px auto;
     }
     .interests-container,
     .goals-container {

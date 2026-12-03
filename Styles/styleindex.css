@@ -24,6 +24,10 @@ a:hover {
     color: rgb(91, 91, 156);
     transition: .3s;
 }
+.card:hover {
+    transform: scale(1.03);
+    transition: .3s;
+}
 table {
     width: 100%;
     max-width: 100%;
@@ -36,6 +40,11 @@ table {
 tr {
     background-color: rgb(0, 80, 100);
     font-weight: bold;
+}
+th,
+td {
+    padding: 7px;
+
 }
 #photo {
     display: flex;
@@ -53,11 +62,12 @@ tr {
 .card {
     background-color: rgb(181, 227, 253);
     width: 100%;
-    padding: 30px;
+    padding: 15px;
     margin-bottom: 30px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(78, 78, 78, 0.05);
     box-sizing: border-box;
+    transition: 0.3s
 }
 @media (min-width: 320px) and (max-width: 1024px){
     nav.navig {
@@ -67,6 +77,9 @@ tr {
         align-items: center;
         margin: 0;
         width: 100%;
+    }
+    nav.navig :last-child {
+        margin-bottom: 10px;
     }
     #photo img{
         max-width: 100%;
@@ -83,5 +96,8 @@ tr {
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         padding-bottom: 8px;
+    }
+    .card {
+        padding: 10px;
     }
 }
