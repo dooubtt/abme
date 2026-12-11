@@ -100,3 +100,18 @@ a:focus-visible {
         font-size: 32px;
     }
 }
+@media (prefers-reduced-motion: reduce) {
+  .intro-block {
+    animation: none;
+  }
+  .badge {
+    animation: none;
+  }
+  .card,
+  .interest-card,
+  .goals-card,
+  .playl {
+    animation: none !important;
+    transition: none !important;
+  }
+}

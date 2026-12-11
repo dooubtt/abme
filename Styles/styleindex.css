@@ -69,6 +69,27 @@ td {
     box-sizing: border-box;
     transition: 0.3s
 }
+@keyframes slideup {
+    0% {
+        opacity: 0;
+        transform: translateY(20px); }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+
+    }
+}
+.card {
+    animation: slideup 500ms ease-out both;
+}
+@keyframes accent {
+  0% { color: black; }
+  50% { color: rgb(91, 91, 156); transform: scale(1.1); }
+  100% { color: black; }
+}
+header h1 {
+    animation: accent 850ms ease-in 2;
+}
 @media (min-width: 320px) and (max-width: 1024px){
     nav.navig {
         gap: 10px;
